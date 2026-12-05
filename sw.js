@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tuna-v17';
+const CACHE_NAME = 'tuna-v18';
 const ASSETS = [
   './',
   './index.html',
